@@ -1,10 +1,10 @@
 module github.com/mbevc1/helloapp
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/go-redis/redis v6.15.9+incompatible
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/stretchr/testify v1.12.1
 )
 
